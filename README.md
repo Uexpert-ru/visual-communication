@@ -57,7 +57,7 @@ The configurable public package was checked for bundled retrieval, a temporary e
 
 The principle base synthesizes ideas from Claus O. Wilke, Jen Christiansen, Edward Tufte, Alberto Cairo, Mark Monmonier, Scott McCloud, Richard E. Mayer and Jacques Bertin. Individual entries retain provenance and limitations. The authors and publishers retain rights to their books.
 
-No open-source license has been selected yet. Public visibility alone does not grant a general redistribution license.
+**Python code: [MIT](LICENSES/MIT.txt). Authored instructions, documentation and the principle compilation (including its search representation): [CC BY 4.0](LICENSES/CC-BY-4.0.txt).** These apply to different parts of the repository, not as alternative licenses for every file. See [LICENSE](LICENSE) for scope and attribution. Third-party book rights remain with their owners. [Brand rules](TRADEMARKS.md) do not require a promotional watermark on generated artifacts.
 
 ## About Uexpert
 

@@ -1,0 +1,51 @@
+Visual Communication · Uexpert — licensing
+Copyright (c) 2026 Artem Kuznetsov (Uexpert / Ю-эксперт)
+
+This repository uses different licenses for code and authored content. These
+are separate scopes, not a choice between two licenses for the same file.
+
+1. Python code: visual-communication/scripts/*.py
+   SPDX-License-Identifier: MIT
+   Full terms: LICENSES/MIT.txt
+
+2. Authored instructions, reference text, documentation and the authored
+   principle compilation, including its generated SQLite representation:
+   SPDX-License-Identifier: CC-BY-4.0
+   Full terms: LICENSES/CC-BY-4.0.txt
+   This covers SKILL.md, references/*.md, README*.md and the authored content
+   in visual-communication/assets/knowledge.sqlite. Other authored repository
+   material is CC-BY-4.0 unless expressly marked otherwise.
+
+3. Third-party material
+   No license is granted here to underlying books, third-party illustrations,
+   logos, fonts, templates or other material not owned by the licensor.
+   Source attributions and any applicable third-party notices remain in force.
+   Ideas and facts do not become exclusive property through this compilation.
+
+4. Brand
+   Copyright permissions above do not grant rights to the Uexpert name, logo
+   or other trademarks. See TRADEMARKS.md. They do permit use of the authored
+   style-profile text under CC-BY-4.0. No original logo is distributed.
+
+Suggested attribution for shared or adapted content:
+"Visual Communication by Artem Kuznetsov · Uexpert (Ю-эксперт),
+https://uexpert.ru/ — https://github.com/Uexpert-ru/visual-communication,
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/.
+Changes: [describe changes if any]."
+This is an example, not a mandatory layout or an advertising placement rule.
+Follow the attribution requirements of the applicable license.
+
+Using the skill does not by itself require placing attribution or a promotional
+watermark on every generated chart, slide or other artifact. If an artifact
+reproduces or adapts licensed text or other protected content, the applicable
+license conditions still apply. The licenses do not change rights in a user's
+input data or grant rights to third-party material in an output.
+
+Русский обзор: Python-код — MIT; авторские инструкции, документация и редакция
+базы принципов, включая её поисковое представление, — CC BY 4.0. Это разные
+области применения, а не двойное лицензирование каждого файла. При передаче
+материалов сохраняйте необходимые уведомления и указывайте авторство, лицензию
+и изменения согласно соответствующим условиям. Права на исходные книги и
+материалы третьих лиц не передаются. Правила бренда — в TRADEMARKS.md.
+Использование скилла само по себе не требует рекламной подписи на каждом
+результате. Полные условия лицензий находятся в LICENSES/.
