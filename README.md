@@ -1,37 +1,64 @@
-# Visual Communication · Ю-эксперт
+# Visual Communication · Uexpert
 
-**Понятные данные — от выбора формы до готовой визуализации.**
+**English** · [Русский](README.ru.md)
 
-Скилл помогает превратить данные и сложные идеи в графики, фактоиды, таблицы, схемы, карты и инфографику для документов, лекций, книг и презентаций. Он выбирает форму под задачу читателя и проверяет готовый результат. В основе — единая база из 78 принципов и меню 25 семейств визуализации.
+**Turn complex information into clear visuals—from choosing the right form to reviewing the finished result.**
 
-**Автор — Артём Кузнецов · Ю-эксперт.** Стиль Ю-эксперт включён по умолчанию; можно подключить свои книги, базу принципов и оформление. [Профиль автора и другие проекты →](https://github.com/Uexpert-ru)
+A configurable Codex skill for charts, factoids, highlighted tables, diagrams, maps, explanatory illustrations and infographics in documents, lectures, books, presentations and video workflows.
 
-A Codex skill for choosing and producing data visualizations and explanatory graphics for documents, lectures, books, presentations and video.
+Created by **Artem Kuznetsov · Uexpert (Ю-эксперт)**. [Visit Uexpert →](https://uexpert.ru/)
 
-It separates the communication format from the encodings inside it: an infographic can combine a chart, a factoid and a diagram. An extensible menu covers 25 families. The skill uses a single 78-principle knowledge base, audience/data/medium constraints, available production tools and rendered-output review. Text or a table can be the right result.
+## What it does
 
-## Installation
+- Chooses a visual form from the reader’s question, evidence, audience and medium. A sentence or table can be the best answer.
+- Separates the communication format from its components: an infographic may contain charts, factoids and diagrams.
+- Uses an extensible menu of **25 visual families** and **one unified base of 78 principles**, with conditions, source locators and verification limits.
+- Routes production to available destination-format tools and checks the actual rendering, labels, values, scales, readability and evidence.
+- Applies **Uexpert as the default style**. Explicit user choices and accepted project templates take priority. No promotional watermark is inserted into the user’s artifacts.
+- Supports private books, an expanded unified principle base and personal visual styles through a separate local pack.
 
-Copy the `visual-communication` directory into your Codex skills directory (usually `~/.codex/skills/`). It is automatically discoverable through `SKILL.md`. Ask Codex to use `$visual-communication` for a visualization task. Production depends on the destination-format tools available in your environment; this skill does not install them.
+## Installation and first use
 
-Optional local retrieval: `python3 visual-communication/scripts/knowledge.py search "таблица" --kind principle --limit 3`. Requires Python 3 with SQLite FTS5; no third-party packages or network access for retrieval. The Markdown principles remain readable without Python.
+Copy the `visual-communication` folder into your Codex skills directory, usually `~/.codex/skills/`. The skill is discoverable through `SKILL.md`.
+
+Example requests:
+
+> Use $visual-communication to choose a suitable form for this research summary and produce an editable graphic for my presentation.
+
+> Review this chart: check whether its form, scale, annotations and emphasis support the intended conclusion.
+
+The skill is an orchestrator, not a standalone rendering application. Production requires suitable tools for the requested format in your environment; the skill does not install them.
 
 ## Private books and styles
 
-You can connect a personal pack outside the repository using `--config` or `VISUAL_COMMUNICATION_CONFIG`. It supplies one expanded canonical principle base, its derived index and your style references, with optional private book-corpus metadata. See [personal-pack.md](visual-communication/references/personal-pack.md). No book upload, remote account or vector database is required for local retrieval. Adding a PDF does not automatically extract or validate new principles.
+Keep personal materials outside the repository. Point `--config` or `VISUAL_COMMUNICATION_CONFIG` to your pack’s JSON configuration. It selects one complete canonical principle revision, its derived search index, optional book-corpus metadata and style references. It replaces the bundled base for that task; two competing principle bases are not applied together.
 
-## Scope and evidence
+See [personal-pack.md](visual-communication/references/personal-pack.md) for configuration, adding books and styles, and rebuilding a principle-only index. Adding a PDF does not automatically read it, verify it or merge its principles. NotebookLM is optional.
 
-The public package includes synthesized principles and bibliography locators, not PDFs, extracted book text, private paths, corporate templates or brand profiles. Books must be obtained separately. This is an instructional skill, not a universal visualization renderer.
+## Local retrieval
 
-The personal source version underwent 14 self-reviewed selection rehearsals and four rendered PDF trials (factoid, bar chart, table, composite infographic). These do not establish universal decision accuracy. Maps, video and interactive output were not produced in that trial. Source verification was selective. The public package has separate structure and local-retrieval checks.
+```sh
+python3 visual-communication/scripts/knowledge.py search "table" --kind principle --limit 3
+python3 visual-communication/scripts/knowledge.py get V032
+python3 visual-communication/scripts/knowledge.py --config /path/to/visual-pack.json config-check
+```
+
+Requires Python 3 with standard-library SQLite FTS5 support. Retrieval needs no network, cloud key, embeddings service or third-party Python package. It is lexical retrieval, not a vector database. The Markdown principles remain readable without Python. Model inference and artifact-production tools may require their own services.
+
+## Scope and validation
+
+This distribution contains synthesized principles and bibliography locators. It excludes original books, extracted book pages, private source paths, client materials, corporate template files and original logos. The owner-approved Uexpert palette and typography adaptation is included. Supply authorized original assets separately when exact brand matching is required.
+
+The personal source version underwent 14 self-reviewed selection rehearsals and four rendered PDF trials: a factoid, bar chart, table and composite infographic. These do not establish universal decision accuracy. Maps, video and interactive output were not produced in that trial. Book-source verification was selective; Mayer coverage was a fragment.
+
+The configurable public package was checked for bundled retrieval, a temporary expanded 79-principle index, relative paths, environment-based selection, invalid configuration rejection and connection to the real private corpus and styles. These are configuration/retrieval checks, not a comparative quality benchmark.
 
 ## Attribution and rights
 
-The principles synthesize ideas from Claus O. Wilke, Jen Christiansen, Edward Tufte, Alberto Cairo, Mark Monmonier, Scott McCloud, Richard E. Mayer and Jacques Bertin. Individual entries preserve provenance and limitations. Mayer coverage was a fragment, not the complete book. Book authors and publishers retain rights to their works.
+The principle base synthesizes ideas from Claus O. Wilke, Jen Christiansen, Edward Tufte, Alberto Cairo, Mark Monmonier, Scott McCloud, Richard E. Mayer and Jacques Bertin. Individual entries retain provenance and limitations. The authors and publishers retain rights to their books.
 
-No open-source license has been selected for this repository yet; public visibility alone does not grant a general redistribution license.
+No open-source license has been selected yet. Public visibility alone does not grant a general redistribution license.
 
-## Для ваших задач
+## About Uexpert
 
-Нужно сделать понятнее исследование, учебный материал, отчёт или презентацию? Посмотрите [другие проекты Ю-эксперт](https://github.com/Uexpert-ru). О найденной проблеме или предложении по скиллу можно написать в Issues этого репозитория.
+Uexpert works on UX research, usability, interface design and professional training. Explore the company’s work and contact options at **[uexpert.ru](https://uexpert.ru/)**. Report skill issues or suggest improvements through this repository’s Issues.
