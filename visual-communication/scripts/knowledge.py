@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2026 Artem Kuznetsov (Uexpert / Ю-эксперт)
 """One local principle base plus primary-source page retrieval. No network calls."""
 import argparse
 from collections import Counter

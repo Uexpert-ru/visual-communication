@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2026 Artem Kuznetsov (Uexpert / Ю-эксперт)
 """Build a principle-only derived index from one canonical Markdown document."""
 import argparse,json,os,re,sqlite3,tempfile
 from pathlib import Path
