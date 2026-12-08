@@ -2,7 +2,7 @@
 name: visual-communication
 description: Select, create, adapt, or review data visualizations and explanatory graphics for documents, lectures, books, presentations, and videos. Choose charts, highlighted tables, diagrams, maps, factoids, or illustrations from the audience's task; apply a verified style and inspect the rendered result. Use alongside the destination-format skill. Not for general product UI design or decorative image requests without an information-communication task.
 metadata:
-  version: "0.8.0-public"
+  version: "0.8.1-public"
 ---
 
 # Visual communication
@@ -71,7 +71,7 @@ Use type, spacing, hierarchy, line weight, annotation and image treatment—not 
 ## Inspect and deliver
 
 1. Recheck values and claims against the source, including denominators, dates, missingness, exclusions, units and transformations. Preserve the limits of small or qualitative samples.
-2. Inspect the actual rendering at destination size: title/caption placement, labels, clipping, chart geometry, panel comparison, meaningful emphasis, color-independent interpretation and legibility. A successful export is not visual QA.
+2. Test whether the rendered form actually makes the intended relationship perceptible. For a path, trace the transitions and stops; a grid of numbered cards may list events while hiding the route. Use an appropriate connected path, journey view or sequence when following movement is the task. Do not prescribe a route when the real task is comparison or exact lookup. Then inspect the actual rendering at destination size: title/caption placement, labels, clipping, chart geometry, panel comparison, meaningful emphasis, color-independent interpretation and legibility. A successful export is not visual QA.
 3. For live teaching/video, check the intended sequence and what the audience must read while listening. For scrolling views, keep decoding information near the relevant marks. For print, check the actual page/column scale and grayscale if relevant.
 4. Deliver the requested artifact, with editable/reproducible source where needed, a concise interpretation, source locator/alt text as appropriate, and material limitations. Do not bury the result under implementation detail.
 
