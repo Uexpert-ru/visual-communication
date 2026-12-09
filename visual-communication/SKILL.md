@@ -2,7 +2,7 @@
 name: visual-communication
 description: Select, create, adapt, or review data visualizations and explanatory graphics for documents, lectures, books, presentations, and videos. Choose charts, highlighted tables, diagrams, maps, factoids, or illustrations from the audience's task; apply a verified style and inspect the rendered result. For whole materials, run agent mode with plan/pilot approval, assembly and review. Use alongside the destination-format skill. Not for general product UI design or decorative image requests without an information-communication task.
 metadata:
-  version: "0.10.1-public"
+  version: "0.10.2-public"
 ---
 
 # Visual communication
