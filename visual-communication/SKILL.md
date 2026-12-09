@@ -1,13 +1,17 @@
 ---
 name: visual-communication
-description: Select, create, adapt, or review data visualizations and explanatory graphics for documents, lectures, books, presentations, and videos. Choose charts, highlighted tables, diagrams, maps, factoids, or illustrations from the audience's task; apply a verified style and inspect the rendered result. Use alongside the destination-format skill. Not for general product UI design or decorative image requests without an information-communication task.
+description: Select, create, adapt, or review data visualizations and explanatory graphics for documents, lectures, books, presentations, and videos. Choose charts, highlighted tables, diagrams, maps, factoids, or illustrations from the audience's task; apply a verified style and inspect the rendered result. For whole materials, run agent mode with plan/pilot approval, assembly and review. Use alongside the destination-format skill. Not for general product UI design or decorative image requests without an information-communication task.
 metadata:
-  version: "0.8.1-public"
+  version: "0.10.1-public"
 ---
 
 # Visual communication
 
 Make the reader understand the intended information accurately in its actual destination. A visual is useful when it improves comparison, explanation, orientation, recall, or a decision. A short sentence or an exact-value table can be the best result.
+
+## Choose the scope
+
+For one graphic, adaptation or minor correction, use the direct workflow below. For a whole document, chapter, longread, deck or other multi-part transformation—or an explicit request for agent mode—read [agent-workflow.md](references/agent-workflow.md). Run that process in the current project chat using the available tools, the same unified principle base and a task-local state directory. Use [agent_state.py](scripts/agent_state.py) to check version-bound approvals and resume stages. A separate development project is optional; do not require moving the user's material there or starting another chat. The helper does not independently authenticate consent or enforce a sandbox.
 
 ## Select the active knowledge and style pack
 
@@ -25,6 +29,12 @@ Keep three distinctions visible in your decisions:
 
 For source-backed reasoning, search the single unified principle base using the local helper; read only the relevant entries in [unified-principles.md](references/unified-principles.md). Conditions and verification status belong to each principle. Do not load the entire corpus for every task.
 
+## Coordinate substantial transformations with the owner
+
+For a substantial document transformation, agree the task and material editing boundaries, then present the visual plan in source context before image production. After plan approval, create and embed a small representative pilot (normally 2–3 visuals); obtain approval of the style and quality before producing the full series. An explicit user instruction may combine or waive stages. Reuse existing approvals; do not ask for routine decisions within the agreed plan. Silence is not approval.
+
+Complete internal content and rendered-layout checks before owner review. Material changes to the agreed meaning, style or scope require renewed agreement; routine corrections do not. Distinguish plan approval, pilot approval, internal verification, owner acceptance and authorization to publish or replace the original. Keep source versions and resumable task state. These gates apply to substantial transformations, not an already authorized single graphic or minor fix.
+
 ## Turn retrieved principles into a design decision
 
 When a choice needs support, search separately for the reader's task and the medium rather than submitting the entire request as one query. Resolve `scripts/knowledge.py` from this skill's location. Examples: `категории столбики` for comparing amounts, `живой слайд самостоятельный документ` for lecture adaptation, and `карта абсолютные числа плотность` for map encoding. These are query examples, not a second rule catalogue.
@@ -34,6 +44,12 @@ Read the full relevant V entry with `get`, including conditions, error examples 
 Connect the selected rule to a concrete choice: representation, baseline, category order, annotation, text load or staging. For a non-obvious choice, retain a short rationale and the decisive V IDs in working/review notes. The audience-facing artifact uses meaningful labels and source attribution; internal V IDs belong there only when requested. A routine edit already determined by an accepted template does not need a ritual search.
 
 Resolve apparent conflicts through conditions and setting. Rich self-paced detail (V051) and reduced live-slide text (V067) serve different situations. Check facts against the actual task data independently of book recommendations; never manufacture a denominator, interval, research finding or missing-data value to satisfy a design rule. Search failure is not proof of absence and does not make NotebookLM a prerequisite.
+
+## Explanatory illustrations are part of visualization
+
+Treat explanatory illustrations, annotated scenes, object/mechanism drawings and short comics as core options alongside charts and diagrams. They may explain a qualitative idea without measured data. For an illustration or an illustrated longread, read [illustration-prompts.md](references/illustration-prompts.md) and compose its semantic brief, replaceable style prompt and production constraints. A picture's palette does not replace an explanation.
+
+For substantial multi-section material, check visual opportunities throughout the text, including stories and examples, and inspect valuable omissions as well as selected forms. If the owner supplies a visual reference/minimum, inventory meaningful illustrations and graphics and meet that scope; do not deliver a small sample as the requested full treatment. Remove obsolete visual directions and duplicate old diagram transcripts from the reading flow while preserving substantive information and a source copy.
 
 ## Select the explanation format and its visual encodings
 
@@ -67,6 +83,8 @@ Use Ю-эксперт by default, unless overridden by an explicit user choice, 
 Read [styles.md](references/styles.md) for neutral styling and user-supplied brand references. An attached/accepted reference has priority over a draft suggestion. Unsupported brand tokens remain unverified; use a clearly identified neutral draft if needed and request the missing reference for branded completion. Do not label an invented palette as official.
 
 Use type, spacing, hierarchy, line weight, annotation and image treatment—not only a palette. Keep category mappings stable throughout the artifact. A brand palette cannot force unreadable text or a misleading quantitative scale.
+
+For generated or edited illustrations, apply the anatomy, object-contact and bounded local-repair checks in [illustration-prompts.md](references/illustration-prompts.md#inspect-and-repair-an-illustration). Layout QA alone does not establish illustration quality.
 
 ## Inspect and deliver
 
