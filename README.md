@@ -29,6 +29,10 @@ Example requests:
 
 The skill is an orchestrator, not a standalone rendering application. Production requires suitable tools for the requested format in your environment; the skill does not install them.
 
+## Illustration prompts
+
+Explanatory scenes and short comics are core visualization options. The skill combines a scene-specific explanation brief, a replaceable visual style profile and destination constraints. See the [reusable illustration prompt template](visual-communication/references/illustration-prompts.md). A longread is reviewed for useful visual opportunities throughout its content; owner-specified reference density is part of the task.
+
 ## Private books and styles
 
 Keep personal materials outside the repository. Point `--config` or `VISUAL_COMMUNICATION_CONFIG` to your pack’s JSON configuration. It selects one complete canonical principle revision, its derived search index, optional book-corpus metadata and style references. It replaces the bundled base for that task; two competing principle bases are not applied together.
@@ -62,3 +66,11 @@ The principle base synthesizes ideas from Claus O. Wilke, Jen Christiansen, Edwa
 ## About Uexpert
 
 Uexpert works on UX research, usability, interface design and professional training. Explore the company’s work and contact options at **[uexpert.ru](https://uexpert.ru/)**. Report skill issues or suggest improvements through this repository’s Issues.
+
+## Agent mode in any project
+
+Use `$visual-communication` in agent mode to transform a complete material in the current Codex project: whole-source analysis, visual plan approval, representative pilot approval, production, assembly, rendered review and owner acceptance. [Workflow](visual-communication/references/agent-workflow.md). The stdlib-only `agent_state.py` helper tracks source/artifact hashes and approval stages; it does not authenticate consent or create a background service. Task files stay with the destination project; the unified principle base is shared.
+
+## Quality update 0.10.1
+
+Illustration QA checks hands, pose, object contact, faces, text and source fidelity, with a bounded local repair loop and before/after review at final size.
